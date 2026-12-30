@@ -187,7 +187,7 @@ This is a static Vite frontend compatible with Vercel, Netlify, or any static ho
 
 `public/companies.csv` is automatically copied into `dist/companies.csv` during build and served from `/companies.csv`.
 
-*(No live deployment URL has been created yet — add the verified URL here after deploying.)*
+https://filesuree-1v4iriybh-nezukoo9408.vercel.app/
 
 ## Known Limitations
 
