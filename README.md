@@ -191,6 +191,9 @@ This is a static Vite frontend compatible with Vercel, Netlify, or any static ho
 
 ## Known Limitations
 
-- The dataset is static and loaded client-side from `companies.csv`; there is no backend database or live government registry sync.
-- Automated visual/browser E2E tests (e.g., Playwright/Cypress) were not added to keep dependencies minimal; core data parsing, search ranking, filtering, sorting, and CSV export logic were verified via Node.js assertions, and production serving was smoke-tested via `vite preview`.
-- Git repository initialization, GitHub push, public deployment, and genuine AI transcript exports into `ai-chats/` remain to be completed externally.
+- ## Known Limitations
+
+- The dataset is static and loaded client-side from `companies.csv`; there is no backend database or live government registry synchronisation.
+- The application does not connect to external AI APIs or LLMs. FileSure Intelligence uses deterministic JavaScript algorithms and the supplied company dataset.
+- Automated visual/browser E2E test frameworks such as Playwright or Cypress are not included in the project dependencies.
+- The application requires an internet-accessible deployment URL for public access.
